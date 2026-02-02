@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velvet Armchair | LuxeLiving</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="index.html" class="logo">LuxeLiving</a>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="living-room.html">Living Room</a></li>
+                        <li><a href="custom-furniture.html">Custom Furniture</a></li>
+                        <li><a href="product.html" class="active">Shop All</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </nav>
+                <div class="header-icons">
+                    <a href="#"><i class="fas fa-search"></i></a>
+                    <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                    <div class="nav-toggle"><i class="fas fa-bars"></i></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumbs -->
+    <div class="container mt-4 mb-2" style="margin-top: 20px;">
+        <p style="color: grey; font-size: 14px;">Home / Living Room / <span
+                style="color: var(--text-color); font-weight: 500;">Velvet Armchair</span></p>
+    </div>
+
+    <section class="section reveal" style="padding-top: 20px;">
+        <div class="container">
+            <div class="product-details-container">
+                <!-- Left: Gallery -->
+                <div class="product-gallery">
+                    <div class="main-image" style="background: none; height: auto;">
+                        <img src="images/prod-armchair.png" alt="Velvet Armchair"
+                            style="max-height: 500px; width: auto; max-width: 100%;">
+                    </div>
+                    <div class="thumbnail-list">
+                        <div class="thumbnail active"
+                            style="background-image: url('images/prod-armchair.png'); background-size: cover; background-position: center;">
+                        </div>
+                        <div class="thumbnail" style="background-color: #eee;"></div>
+                        <div class="thumbnail" style="background-color: #eee;"></div>
+                    </div>
+                </div>
+
+                <!-- Right: Info -->
+                <div class="product-info-details">
+                    <h2>Velvet Armchair</h2>
+                    <p class="product-price">$299.00</p>
+                    <div class="product-rating mb-2">
+                        <i class="fas fa-star" style="color: gold;"></i>
+                        <i class="fas fa-star" style="color: gold;"></i>
+                        <i class="fas fa-star" style="color: gold;"></i>
+                        <i class="fas fa-star" style="color: gold;"></i>
+                        <i class="fas fa-star-half-alt" style="color: gold;"></i>
+                        <span style="font-size: 14px; color: grey;">(42 Reviews)</span>
+                    </div>
+                    <p class="product-description">
+                        Experience ultimate comfort with our premium Velvet Armchair. Crafted with a solid wood frame
+                        and high-density foam cushioning, this piece combines durability with luxury. The rich velvet
+                        upholstery adds a touch of elegance to any room.
+                    </p>
+
+                    <div class="product-options">
+                        <div class="option-group">
+                            <label>Color</label>
+                            <div class="color-options">
+                                <div class="color-swatch selected" style="background-color: #2c3e50;"></div>
+                                <div class="color-swatch" style="background-color: #e67e22;"></div>
+                                <div class="color-swatch" style="background-color: #95a5a6;"></div>
+                            </div>
+                        </div>
+                        <div class="option-group">
+                            <label>Quantity</label>
+                            <div class="quantity-selector">
+                                <button class="qty-btn">-</button>
+                                <input type="text" class="qty-input" value="1" readonly>
+                                <button class="qty-btn">+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="btn add-to-cart-btn">Add to Cart</button>
+
+                    <div style="margin-top: 20px; font-size: 14px; color: grey;">
+                        <p><i class="fas fa-truck"></i> Free Shipping Details</p>
+                        <p><i class="fas fa-shield-alt"></i> 5-Year Warranty</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section reveal" style="background-color: #f9f9f9;">
+        <div class="container">
+            <h2 class="mb-3">You May Also Like</h2>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card reveal" style="--delay: 1">
+                    <div class="card-image-container">
+                        <img src="images/prod-armchair.png" alt="Velvet Armchair">
+                        <div class="product-image-placeholder"></div>
+                    </div>
+                    <div class="card-details">
+                        <div class="card-meta">
+                            <span class="badge">Related</span>
+                            <i class="far fa-heart wishlist-icon"></i>
+                        </div>
+                        <h4 class="product-title">Matching Footstool</h4>
+                        <div class="card-footer">
+                            <div class="price-info">
+                                <span class="price-label">Price</span>
+                                <span class="price-amount">$89.00</span>
+                            </div>
+                            <button class="btn-buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card reveal" style="--delay: 2">
+                    <div class="card-image-container">
+                        <div class="product-image-placeholder"></div>
+                    </div>
+                    <div class="card-details">
+                        <div class="card-meta">
+                            <span class="badge">Related</span>
+                            <i class="far fa-heart wishlist-icon"></i>
+                        </div>
+                        <h4 class="product-title">Side Table</h4>
+                        <div class="card-footer">
+                            <div class="price-info">
+                                <span class="price-label">Price</span>
+                                <span class="price-amount">$149.00</span>
+                            </div>
+                            <button class="btn-buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card reveal" style="--delay: 3">
+                    <div class="card-image-container">
+                        <div class="product-image-placeholder"></div>
+                    </div>
+                    <div class="card-details">
+                        <div class="card-meta">
+                            <span class="badge">Related</span>
+                            <i class="far fa-heart wishlist-icon"></i>
+                        </div>
+                        <h4 class="product-title">Floor Lamp</h4>
+                        <div class="card-footer">
+                            <div class="price-info">
+                                <span class="price-label">Price</span>
+                                <span class="price-amount">$199.00</span>
+                            </div>
+                            <button class="btn-buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container reveal">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>LuxeLiving</h3>
+                    <p>Elevating your living space with timeless design and superior quality.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="living-room.html">Shop</a></li>
+                        <li><a href="custom-furniture.html">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Social</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LuxeLiving. All specific rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

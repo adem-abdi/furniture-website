@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Furniture | Living Room</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="index.html" class="logo">LuxeLiving</a>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="living-room.html" class="active">Living Room</a></li>
+                        <li><a href="custom-furniture.html">Custom Furniture</a></li>
+                        <li><a href="product.html">Shop All</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </nav>
+                <div class="header-icons">
+                    <a href="#"><i class="fas fa-search"></i></a>
+                    <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                    <div class="nav-toggle"><i class="fas fa-bars"></i></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section class="hero hero-subpage" style="height: 50vh;">
+        <div class="hero-bg" style="background-image: url('images/cat-living.png');"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="text-center reveal-text" style="color: var(--primary-color);">Living Room
+                </h1>
+                <p class="text-center reveal-text" style="animation-delay: 0.8s;">
+                    Where comfort meets craftsmanship. Explore our curated selection of wood-framed sofas and bespoke
+                    coffee tables.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters & Sort -->
+    <div class="filters-bar">
+        <div class="container">
+            <div class="filters-inner">
+                <div class="filter-group">
+                    <label>Filter by:</label>
+                    <select class="form-select">
+                        <option>All Types</option>
+                        <option>Sofas</option>
+                        <option>Chairs</option>
+                        <option>Tables</option>
+                        <option>Storage</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Sort by:</label>
+                    <select class="form-select">
+                        <option>Featured</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                        <option>Newest</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Grid -->
+    <section class="section">
+        <div class="container">
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card reveal" style="--delay: 1">
+                    <div class="card-image-container">
+                        <img src="images/prod-sofa.png" alt="Cloud Sectional Sofa">
+                    </div>
+                    <div class="card-details">
+                        <div class="card-meta">
+                            <span class="badge">Popular</span>
+                            <i class="far fa-heart wishlist-icon"></i>
+                        </div>
+                        <h4 class="product-title">Cloud Sectional Sofa</h4>
+                        <div class="card-footer">
+                            <div class="price-info">
+                                <span class="price-label">Price</span>
+                                <span class="price-amount">$2,499.00</span>
+                            </div>
+                            <button class="btn-buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card reveal" style="--delay: 2">
+                    <div class="card-image-container">
+                        <img src="images/prod-armchair.png" alt="Mid-Century Armchair">
+                    </div>
+                    <div class="card-details">
+                        <div class="card-meta">
+                            <span class="badge">Best Seller</span>
+                            <i class="far fa-heart wishlist-icon"></i>
+                        </div>
+                        <h4 class="product-title">Mid-Century Armchair</h4>
+                        <div class="card-footer">
+                            <div class="price-info">
+                                <span class="price-label">Price</span>
+                                <span class="price-amount">$499.00</span>
+                            </div>
+                            <button class="btn-buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card reveal" style="--delay: 3">
+                    <div class="card-image-container">
+                        <div class="product-image-placeholder"
+                            style="background: #eee; display: flex; align-items: center; justify-content: center; height: 100%;">
+                            <i class="fas fa-image fa-2x" style="color:#ccc"></i>
+                        </div>
+                    </div>
+                    <div class="card-details">
+                        <div class="card-meta">
+                            <span class="badge">Featured</span>
+                            <i class="far fa-heart wishlist-icon"></i>
+                        </div>
+                        <h4 class="product-title">Marble Coffee Table</h4>
+                        <div class="card-footer">
+                            <div class="price-info">
+                                <span class="price-label">Price</span>
+                                <span class="price-amount">$350.00</span>
+                            </div>
+                            <button class="btn-buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card reveal" style="--delay: 4">
+                    <div class="card-image-container">
+                        <div class="product-image-placeholder"></div>
+                    </div>
+                    <div class="card-details">
+                        <div class="card-meta">
+                            <span class="badge">New</span>
+                            <i class="far fa-heart wishlist-icon"></i>
+                        </div>
+                        <h4 class="product-title">TV Console Unit</h4>
+                        <div class="card-footer">
+                            <div class="price-info">
+                                <span class="price-label">Price</span>
+                                <span class="price-amount">$699.00</span>
+                            </div>
+                            <button class="btn-buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card reveal" style="--delay: 5">
+                    <div class="card-image-container">
+                        <div class="product-image-placeholder"></div>
+                    </div>
+                    <div class="card-details">
+                        <div class="card-meta">
+                            <span class="badge">Sale</span>
+                            <i class="far fa-heart wishlist-icon"></i>
+                        </div>
+                        <h4 class="product-title">Leather Recliner</h4>
+                        <div class="card-footer">
+                            <div class="price-info">
+                                <span class="price-label">Price</span>
+                                <span class="price-amount">$899.00</span>
+                            </div>
+                            <button class="btn-buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card reveal" style="--delay: 6">
+                    <div class="card-image-container">
+                        <div class="product-image-placeholder"></div>
+                    </div>
+                    <div class="card-details">
+                        <div class="card-meta">
+                            <span class="badge">Popular</span>
+                            <i class="far fa-heart wishlist-icon"></i>
+                        </div>
+                        <h4 class="product-title">Side Table</h4>
+                        <div class="card-footer">
+                            <div class="price-info">
+                                <span class="price-label">Price</span>
+                                <span class="price-amount">$149.00</span>
+                            </div>
+                            <button class="btn-buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination text-center mt-4" style="margin-top: 50px;">
+                <a href="#" class="page-link active">1</a>
+                <a href="#" class="page-link">2</a>
+                <a href="#" class="page-link">3</a>
+                <a href="#" class="page-link"><i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container reveal">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>LuxeLiving</h3>
+                    <p>Elevating your living space with timeless design and superior quality.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="living-room.html">Shop</a></li>
+                        <li><a href="custom-furniture.html">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Social</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LuxeLiving. All specific rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
